@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="el" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ολοκληρωμένες Λογιστικές Λύσεις | Οικονομοτεχνική Αχαΐας ΙΚΕ</title>
+    <meta name="description" content="Λογιστικό & Φοροτεχνικό Γραφείο - Παναγιώτης & Κωνσταντίνος Βασιλόπουλος στο Αίγιο. Επαγγελματική υποστήριξη με 5 αστέρια αξιοπιστίας.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        corporate: {
+                            navy: '#0F172A',
+                            slate: '#1E293B',
+                            gold: '#D4AF37',
+                            accent: '#2563EB',
+                        }
+                    },
+                    borderRadius: {
+                        '3xl': '1.5rem',
+                        '4xl': '2rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.85);
+        }
+        .hero-gradient {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1486406146926-c627a92fb1ab?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .bento-item {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 px-4 py-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex items-center justify-between glass-nav border border-white/20 shadow-lg rounded-full px-6 py-3">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-corporate-navy rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold tracking-tighter text-lg italic">O</span>
+                </div>
+                <div class="hidden sm:block">
+                    <span class="text-corporate-navy font-bold text-lg leading-tight block">Οικονομοτεχνική</span>
+                    <span class="text-corporate-accent font-medium text-xs tracking-widest uppercase block -mt-1">Αχαΐας ΙΚΕ</span>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#services" class="hover:text-corporate-accent transition-colors">Υπηρεσίες</a>
+                <a href="#about" class="hover:text-corporate-accent transition-colors">Το Γραφείο</a>
+                <a href="#contact" class="hover:text-corporate-accent transition-colors">Επικοινωνία</a>
+            </div>
+
+            <a href="tel:2691061353" class="bg-corporate-navy hover:bg-corporate-accent text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all shadow-md flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>26910 61353</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-height-[90vh] pt-32 pb-20 px-4 md:px-8 hero-gradient text-white flex items-center justify-center">
+        <div class="max-w-4xl text-center space-y-8">
+            <div class="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm font-medium animate-fade-in">
+                <span class="text-corporate-gold mr-2 text-lg">★★★★★</span>
+                <span>Κορυφαία Αξιοπιστία στο Αίγιο</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1]">
+                Ολοκληρωμένες <span class="text-corporate-gold">Οικονομοτεχνικές</span> & Λογιστικές Λύσεις
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
+                Εξειδικευμένη υποστήριξη για επιχειρήσεις και ιδιώτες από τους 
+                <span class="text-white font-medium">Παναγιώτη & Κωνσταντίνο Βασιλόπουλο</span>. 
+                Χτίζουμε σχέσεις εμπιστοσύνης με γνώση και υπευθυνότητα.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                <a href="tel:2691061353" class="w-full sm:w-auto bg-corporate-accent hover:bg-blue-600 text-white px-10 py-4 rounded-full text-lg font-bold shadow-2xl shadow-blue-500/20 transition-all flex items-center justify-center gap-3 group">
+                    <span>Καλέστε μας</span>
+                    <svg class="group-hover:translate-x-1 transition-transform" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+                <div class="text-sm text-slate-400 mt-2 sm:mt-0 italic flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span>Άμεση εξυπηρέτηση</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-4 md:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16 space-y-4">
+            <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm">Οι Υπηρεσίες μας</h2>
+            <p class="text-3xl md:text-5xl font-bold text-corporate-navy tracking-tight">Εξειδικευμένη Φροντίδα για κάθε Φορολογική Ανάγκη</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1 -->
+            <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl transition-all duration-300">
+                <div class="w-14 h-14 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-6 text-corporate-accent">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-corporate-navy">Φορολογικές Δηλώσεις</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Ολοκληρωμένη σύνταξη και υποβολή δηλώσεων Ε1, Ε2, Ε3 για ιδιώτες και επιχειρήσεις με απόλυτη ακρίβεια.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl transition-all duration-300">
+                <div class="w-14 h-14 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-6 text-corporate-accent">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-corporate-navy">Τήρηση Βιβλίων</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Μηχανογραφική τήρηση λογιστικών βιβλίων όλων των κατηγοριών και διαρκής ενημέρωση για την πορεία της επιχείρησής σας.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl transition-all duration-300">
+                <div class="w-14 h-14 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-6 text-corporate-accent">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-corporate-navy">Μισθοδοσία</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Διαχείριση προσωπικού, υπολογισμός μισθοδοσίας, ΑΠΔ και εργατικά ζητήματα με απόλυτη συνέπεια προς τους εργαζόμενους.</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="service-card p-8 bg-slate-50 border border-slate-100 rounded-3xl transition-all duration-300">
+                <div class="w-14 h-14 bg-white shadow-sm rounded-2xl flex items-center justify-center mb-6 text-corporate-accent">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3 text-corporate-navy">Σύσταση Εταιρειών</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">Συμβουλευτική υποστήριξη και άμεση διεκπεραίωση για την έναρξη ή μεταβολή της επιχείρησής σας.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-corporate-navy py-24 px-4 md:px-8 text-white">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+            <div class="lg:w-1/2 space-y-8">
+                <h2 class="text-corporate-gold font-bold tracking-widest uppercase text-sm">Ποιοι Είμαστε</h2>
+                <h3 class="text-4xl md:text-5xl font-bold tracking-tight leading-tight">Εμπειρία, Γνώση & Διαχρονική Εμπιστοσύνη</h3>
+                <p class="text-lg text-slate-300 leading-relaxed font-light">
+                    Το γραφείο "Οικονομοτεχνική Αχαΐας ΙΚΕ", με επικεφαλής τους <span class="text-white font-medium">Παναγιώτη & Κωνσταντίνο Βασιλόπουλο</span>, 
+                    αποτελεί σημείο αναφοράς στο Αίγιο για την παροχή λογιστικών υπηρεσιών υψηλού επιπέδου. 
+                    Με πολυετή εμπειρία και συνεχή επιμόρφωση, προσφέρουμε λύσεις που ανταποκρίνονται στις σύγχρονες προκλήσεις.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-4">
+                    <div class="flex items-center gap-4">
+                        <div class="text-corporate-gold text-4xl font-bold">5.0</div>
+                        <div class="text-xs uppercase tracking-widest text-slate-400">Google Rating<br><span class="text-corporate-gold">★★★★★</span></div>
+                    </div>
+                    <div class="flex items-center gap-4 border-l border-white/10 pl-8">
+                        <div class="text-corporate-gold text-4xl font-bold">100%</div>
+                        <div class="text-xs uppercase tracking-widest text-slate-400">Εμπιστοσύνη<br>Πελατών</div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 w-full grid grid-cols-2 gap-4">
+                <div class="space-y-4 pt-12">
+                    <div class="bg-white/5 p-8 rounded-4xl border border-white/10 backdrop-blur-sm bento-item hover:bg-white/10">
+                        <p class="text-white font-bold mb-2">Υπευθυνότητα</p>
+                        <p class="text-slate-400 text-xs uppercase tracking-widest">Συνέπεια σε κάθε προθεσμία</p>
+                    </div>
+                    <div class="bg-white/5 p-8 rounded-4xl border border-white/10 backdrop-blur-sm bento-item hover:bg-white/10">
+                        <p class="text-white font-bold mb-2">Εχεμύθεια</p>
+                        <p class="text-slate-400 text-xs uppercase tracking-widest">Ασφάλεια των δεδομένων σας</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="bg-white/5 p-8 rounded-4xl border border-white/10 backdrop-blur-sm bento-item hover:bg-white/10">
+                        <p class="text-white font-bold mb-2">Τεχνογνωσία</p>
+                        <p class="text-slate-400 text-xs uppercase tracking-widest">Βαθιά γνώση της νομοθεσίας</p>
+                    </div>
+                    <div class="bg-corporate-accent p-8 rounded-4xl shadow-2xl shadow-blue-500/20 bento-item flex items-center justify-center text-center">
+                        <div>
+                            <p class="text-3xl font-bold text-white mb-1">5/5</p>
+                            <p class="text-[10px] uppercase font-bold tracking-widest opacity-80">Αξιολογήσεις</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - Emphasis on Quality -->
+    <section class="py-24 px-4 bg-slate-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="text-blue-600 font-bold mb-4 tracking-widest uppercase text-xs">Γιατί να μας επιλέξετε</div>
+            <blockquote class="text-2xl md:text-3xl font-medium text-slate-800 leading-relaxed">
+                "Η βαθιά γνώση, η εξαιρετική κατάρτιση και η εμπιστοσύνη που εμπνέουν, 
+                είναι οι λόγοι που το γραφείο Βασιλόπουλου ξεχωρίζει στην Αχαΐα."
+            </blockquote>
+            <div class="mt-8 flex items-center justify-center gap-3">
+                <div class="w-12 h-0.5 bg-blue-600"></div>
+                <span class="text-corporate-navy font-bold uppercase tracking-widest text-sm">Κριτικές Google & Facebook</span>
+                <div class="w-12 h-0.5 bg-blue-600"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 md:px-8 max-w-4xl mx-auto">
+        <div class="text-center space-y-12">
+            <div class="space-y-4">
+                <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm">Επικοινωνία</h2>
+                <p class="text-4xl md:text-5xl font-bold text-corporate-navy tracking-tight">Είμαστε εδώ για εσάς</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                <div class="p-8 bg-slate-50 rounded-4xl border border-slate-100 flex flex-col items-center text-center space-y-4">
+                    <div class="w-16 h-16 bg-white shadow-sm rounded-2xl flex items-center justify-center text-blue-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-bold text-xl mb-1 text-corporate-navy">Διεύθυνση</p>
+                        <p class="text-slate-600 leading-relaxed">Μητροπόλεως 125, Αίγιο<br>Τ.Κ. 251 00, Αχαΐα</p>
+                    </div>
+                </div>
+
+                <div class="p-8 bg-slate-50 rounded-4xl border border-slate-100 flex flex-col items-center text-center space-y-4">
+                    <div class="w-16 h-16 bg-white shadow-sm rounded-2xl flex items-center justify-center text-blue-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-bold text-xl mb-1 text-corporate-navy">Τηλέφωνο</p>
+                        <a href="tel:2691061353" class="text-2xl font-bold text-corporate-navy hover:text-blue-600 transition-colors">26910 61353</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-corporate-navy text-white py-12 px-4 md:px-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <p class="font-bold text-xl mb-1">Οικονομοτεχνική Αχαΐας ΙΚΕ</p>
+                <p class="text-slate-400 text-sm">Διαρκώς δίπλα στον επαγγελματία και τον ιδιώτη.</p>
+            </div>
+            
+            <div class="flex flex-col items-center md:items-end gap-2 text-xs text-slate-500 uppercase tracking-widest">
+                <p>&copy; 2026 Οικονομοτεχνική Αχαΐας ΙΚΕ. Με επιφύλαξη παντός δικαιώματος.</p>
+                <p>Designed and Developed by <a href="https://webbnb.gr" class="text-slate-400 hover:text-white transition-colors">WebBnb</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- No scripts as requested, pure HTML/Tailwind CDN -->
+</body>
+</html>
